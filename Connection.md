@@ -14,7 +14,7 @@ User name | `runner`
 
 ## SSH/SFTP
 
-Link | [ssh://runner@example.com:8080/](ssh://runner@example.com:8080/)
+Link | <a href="ssh://runner@example.com:8080">ssh://runner@example.com:8080/</a>
 --|--
 Command | `ssh runner@example.com`
 Address | `example.com`
